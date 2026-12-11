@@ -2,7 +2,7 @@
 
 Stabilní release:
 
-* [MetaCheckClient 1.0.3](Release-1.0.3)
+* [MetaCheckClient 1.0.6](Release-1.0.6)
 
 # MetaCheckClient
 
